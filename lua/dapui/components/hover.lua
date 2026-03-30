@@ -17,6 +17,8 @@ return function(client, send_ready)
   local render_vars = require("dapui.components.variables")(client, send_ready)
   local prompt_func
 
+  client.listen.scopes(send_ready)
+
   return {
     set_expression = function(new_expr, context)
       expression = new_expr
